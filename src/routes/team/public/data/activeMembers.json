@@ -1,0 +1,57 @@
+[
+    {
+        "name" : "Akul Dixit",
+        "role" : "Captain",
+        "content" : "Akul is a junior in his 3rd year of FTC. His first experiences with FIRST and robotics, in general, were in 1st grade when he saw his older brother build LEGO mindstorms robots in FLL, and he has been hooked to robotics ever since. He joined FTC team 14607 to join the unique community and gain new experiences in robotics. In addition to FTC, he likes to use CAD and 3D printers. In his free time, Akul likes to play basketball and video games.",
+        "image" : "/img/routes/team/members/akul.jpg"
+    },
+    {
+        "name" : "Shirdi Palle",
+        "role" : "Junior Captain",
+        "content" : "Shirdi is a sophmore in her fifth year at FIRST, being a part of her FLL team from 3rd-6th grade. She joined because of her love of robots and innovation projects. She discovered her passion for STEM when she was attending STEM fairs as an elementary school student. In addition to robotics, Shirdi plays basketball, was a board member of a middle school business club, and was part of her middle school Technology Student Association.",
+        "image" : "/img/routes/team/members/shirdi.jpg"
+    },
+    {
+        "name" : "Anush Devkar",
+        "role" : "Junior Captain",
+        "content" : "Anush is a sophmore in his 2nd year of FTC. His first experience with FIRST was in 4th grade when he participated in FLL. His passion for robotics was rediscovered in 6th grade, when he participated in VEX Robotics. He was fortunate enough to have the robotic parts stationed at his house, so Anush was able to work on building the robot outside of meeting times as well. Since then, his love for robotics and coding only grew. In addition to FTC, he is a shadow for a non-profit organization who has helped over 22,000 people (PASTA), is a certified 2nd degree instructor in taekwondo, and is playing soccer.",
+        "image" : "/img/routes/team/members/anush.jpg"
+    },
+    {
+        "name" : "Rocco Zhang",
+        "role" : "Team Member",
+        "content" : "Rocco is a junior in his third year of FTC, joining for his interest in coding. He found his passion for STEM when he joined Science Olympiad in sixth and eighth grade, and wanted to experience FIRST’s unique community by joining the team. Rocco also enjoys participating in debate, swimming, and playing video games in his free time.",
+        "image" : "/img/routes/team/members/rocco.jpg"
+    },
+    {
+        "name" : "Devin Park",
+        "role" : "Team Member",
+        "content" : "Devin is a sophmore at TJHSST and is in his 1st year of FTC. His first experience in FIRST was in 4th grade when he participated in FLL. Ever since, he loved to colaborate in teams and working together to create a final product. 9th grade, he participated in Botball robotics, and now, FTC. In his free time, he likes to study math , develop websites, and create simulations. He is the developer for this FTC Website",
+        "image" : "/img/routes/team/members/devin.jpg",
+        "github" : "https://github.com/UsernameDP"
+    },
+    {
+        "name" : "Kara",
+        "role" : "Team Member",
+        "content" : "Working with robotics teams and several game challenges over the years, Kara, now a sophmore, has done so due to her interests in STEM and her love for the dynamics of robotics competitons. As part of her FIRST year of FTC, she is excited to contribute her skills to create fierce game-changing robots and to inspire others to do so too.",
+        "image" : "/img/routes/team/members/kara.jpg"
+    },
+    {
+        "name" : "Christoph",
+        "role" : "Team Member",
+        "content" : "Christoph is a sophomore in his second year of FIRST. He discovered robotics during his Freshman year when he joined his previous school's FRC team and found the club gradually becoming a big part of his life. This year, Christoph wanted to continue his FIRST journey and decided to join Robot Uprising. He also enjoys learning about other STEM fields, such as physics, watching movies, and wrestling, even if he lacks the talent for it.        ",
+        "image" : "/img/routes/team/members/christoph.jpg"
+    },
+    {
+        "name": "Shawn",
+        "role" : "Team Member",
+        "content" : "Shawn is a sophomore in his 1st year of FTC. His passion for robotics was first discovered by participating in VEX in 8th grade, he joined robot uprising to meet unique people and gain new experiences in robotics. In his free time, Shawn enjoys solving the Rubik’s cube and playing video games.",
+        "image" : "/img/routes/team/members/shawn.jpg"
+    },
+    {
+        "name" : "Dhanvin",
+        "role" : "Team Member",
+        "content" : "Dhanvin is currently a sophomore in his second year at FTC. His journey with FIRST began 8 years ago when he joined FLL in 1st grade. His passion for robotics and teamwork led him to begin a FTC team during his time in middle school. In addition to being part of FTC, he is also a coach for an FLL team that achieved remarkable success by competing at the World Championships in the past year. Outside of robotics, Dhanvin enjoys participating in basketball, badminton, and various computer-vision projects.",
+        "image" : "/img/routes/team/members/dhanvin.jpg"
+    }
+]
